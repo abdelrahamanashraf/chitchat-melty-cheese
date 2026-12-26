@@ -606,6 +606,25 @@
       border-color: var(--gold);
     }
 
+    .btn-emerald {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--emerald) 0%, #094f2a 100%);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      box-shadow: 0 10px 24px rgba(12, 99, 54, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.25);
+      transition: transform 0.22s var(--bounce), box-shadow 0.22s;
+    }
+    .btn-emerald:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(12, 99, 54, 0.38);
+    }
+
     .hero-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1847,6 +1866,21 @@
         padding: 86px 0 24px;
       }
 
+      .hero-ctas {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+      }
+      .hero-ctas .btn-primary,
+      .hero-ctas .cta-pdf-full {
+        grid-column: 1 / -1;
+      }
+      .hero-ctas .btn-emerald,
+      .hero-ctas .btn-secondary {
+        padding: 12px 14px;
+        font-size: 0.84rem;
+      }
+
       .brand-sub {
         display: none;
       }
@@ -1984,10 +2018,16 @@
             </p>
             <div class="hero-ctas">
               <a href="#menu" class="btn-primary pressable" data-i18n="ctaMenu">Explore Menu &amp; Order</a>
-              <button class="btn-secondary pressable" onclick="jumpToCat('hot_coffee')" data-i18n="ctaDrinks">Coffee &amp; Drinks</button>
-              <a href="#builder" class="btn-secondary pressable" data-i18n="ctaBuilder">Build Your Pan</a>
-              <a href="/menu/ChitChat-Official-Menu.pdf" target="_blank" rel="noopener" class="btn-secondary pressable"
-                data-i18n="ctaPdf">Menu PDF ↗</a>
+              <button class="btn-emerald pressable" onclick="jumpToCat('hot_coffee')">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                <span data-i18n="ctaDrinks">Coffee &amp; Drinks</span>
+              </button>
+              <a href="#builder" class="btn-secondary pressable">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+                <span data-i18n="ctaBuilder">Build Your Pan</span>
+              </a>
+              <a href="/menu/ChitChat-Official-Menu.pdf" target="_blank" rel="noopener" class="btn-secondary pressable cta-pdf-full"
+                data-i18n="ctaPdf">Official Menu PDF ↗</a>
             </div>
 
             <div class="hero-stats">
