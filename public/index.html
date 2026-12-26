@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ChitChat Coffee &amp; Melty Cheese Pans — Sheikh Zayed | Open 24 Hours</title>
+  <meta name="description" content="ChitChat Coffee & Melty Cheese Pans in Mall El Moaz, Rawdat Zayed, El Sheikh Zayed. 100% Baladi Beef Melty Cheese Pans, Specialty Espresso, Turkish Coffee, Frappes, Milkshakes & Sundaes. Open 24 hours." />
+  <meta property="og:title" content="ChitChat Coffee & Melty Cheese Pans — Sheikh Zayed" />
+  <meta property="og:description" content="Your Mood, Your Taste, Your Place! Specialty Coffee & 100% Baladi Beef Melty Cheese Pans at Mall El Moaz, Sheikh Zayed. Order direct with 0% commission." />
+  <meta property="og:image" content="/images/melty-cheese-pan.jpg" />
+  <link rel="icon" type="image/jpeg" href="/images/brand-highlight.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #07160f;
+      --bg-surface: #0c2117;
+      --bg-card: rgba(16, 40, 28, 0.72);
+      --bg-card-solid: #10281c;
+      --bg-glass: rgba(10, 28, 19, 0.78);
+      --gold: #f5a623;
+      --gold-bright: #ffc857;
+      --gold-deep: #d97706;
+      --leaf: #4ade80;
+      --leaf-dark: #16a34a;
+      --cream: #fff8ee;
+      --cream-2: #e7dfd1;
+      --muted: #9eb5a7;
+      --border: rgba(245, 166, 35, 0.18);
+      --border-soft: rgba(255, 248, 238, 0.10);
+      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --font-sans: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Playfair Display', 'Cairo', Georgia, serif;
+    }
+
+    html[dir="rtl"] {
+      --font-sans: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-serif: 'Cairo', Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg-deep); color: var(--cream); }
+    body {
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(900px 520px at 85% -5%, rgba(245, 166, 35, 0.16), transparent 60%),
+        radial-gradient(760px 520px at 10% 15%, rgba(74, 222, 128, 0.11), transparent 60%),
+        linear-gradient(180deg, #06140d 0%, #091d13 45%, #07160f 100%);
+      color: var(--cream);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 1200px;
+      z-index: 90;
+      background: var(--bg-glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 18px rgba(245, 166, 35, 0.35);
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand-name {
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--cream);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--gold-bright);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--cream-2);
+    }
+    .nav-links a { transition: color 0.2s; }
+    .nav-links a:hover { color: var(--gold-bright); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.05);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--cream);
+      transition: all 0.2s;
+    }
+    .lang-btn:hover { border-color: var(--gold); color: var(--gold-bright); }
+
+    .cart-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+      color: #160e02;
+      font-weight: 800;
+      font-size: 0.84rem;
+      box-shadow: 0 8px 24px rgba(245, 166, 35, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cart-nav-btn:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(245, 166, 35, 0.45); }
+    .cart-badge {
+      background: #07160f;
+      color: var(--gold-bright);
+      min-width: 21px;
+      height: 21px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 126px 0 72px;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+      color: #86efac;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--leaf);
+      box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+      70% { box-shadow: 0 0 0 9px rgba(74, 222, 128, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.35rem, 4.7vw, 3.85rem);
+      line-height: 1.1;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 55%, #fb923c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--cream-2);
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-deep) 100%);
+      color: #160e02;
+      font-weight: 800;
+      font-size: 0.94rem;
+      box-shadow: 0 12px 30px rgba(245, 166, 35, 0.34);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px rgba(245, 166, 35, 0.48); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: rgba(255, 248, 238, 0.06);
+      border: 1px solid var(--border);
+      color: var(--cream);
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { background: rgba(245, 166, 35, 0.14); border-color: var(--gold); }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      max-width: 520px;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+    .stat-val {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      line-height: 1.2;
+    }
+    .stat-lbl {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    /* Hero Collage */
+    .hero-visual {
+      position: relative;
+      display: grid;
+      gap: 14px;
+    }
+    .hero-main-img {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-main-img img {
+      width: 100%;
+      aspect-ratio: 16 / 10.5;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .hero-main-img:hover img { transform: scale(1.03); }
+    .hero-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .hero-sub-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+    }
+    .hero-sub-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10.5;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .hero-sub-card:hover img { transform: scale(1.05); }
+    .img-cap {
+      position: absolute;
+      inset-inline: 10px;
+      bottom: 10px;
+      background: rgba(7, 22, 15, 0.82);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 248, 238, 0.14);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--cream);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+    }
+    .floating-emblem {
+      position: absolute;
+      top: -22px;
+      inset-inline-end: -16px;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      border: 3px solid var(--gold);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+      z-index: 5;
+      overflow: hidden;
+      background: var(--bg-deep);
+    }
+    .floating-emblem img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Trust Strip */
+    .trust-strip {
+      border-block: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.025);
+      padding: 18px 0;
+      margin-bottom: 64px;
+    }
+    .trust-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--cream-2);
+    }
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .trust-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* Section Headers */
+    .section { padding: 56px 0; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .sec-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .sec-sub {
+      color: var(--muted);
+      font-size: 0.94rem;
+      max-width: 560px;
+      margin-top: 6px;
+    }
+
+    /* Menu Controls */
+    .menu-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .cat-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+      max-width: 100%;
+    }
+    .cat-tabs::-webkit-scrollbar { display: none; }
+    .cat-tab {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.04);
+      color: var(--cream-2);
+      font-weight: 700;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .cat-tab:hover { border-color: var(--gold); color: var(--cream); }
+    .cat-tab.active {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #160e02;
+      border-color: transparent;
+      box-shadow: 0 8px 22px rgba(245, 166, 35, 0.3);
+    }
+
+    .menu-search {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 300px;
+    }
+    .menu-search input {
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.05);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .menu-search input:focus { border-color: var(--gold); }
+    .menu-search input::placeholder { color: var(--muted); }
+
+    /* Category Spotlight Banner */
+    .cat-banner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(16, 40, 28, 0.9), rgba(10, 27, 19, 0.95));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35);
+    }
+    .cat-banner-img {
+      width: 100%;
+      height: 100%;
+      min-height: 240px;
+      max-height: 310px;
+      object-fit: cover;
+    }
+    .cat-banner-body { padding: 26px 28px; }
+    .cat-banner-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(245, 166, 35, 0.16);
+      color: var(--gold-bright);
+      font-size: 0.74rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .cat-banner-title {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .cat-banner-desc {
+      font-size: 0.92rem;
+      color: var(--cream-2);
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .menu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .menu-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
+    .menu-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .menu-item-name {
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+    .menu-item-ar {
+      font-size: 0.84rem;
+      color: var(--gold-bright);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .menu-price {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--gold-bright);
+      white-space: nowrap;
+      background: rgba(245, 166, 35, 0.12);
+      border: 1px solid rgba(245, 166, 35, 0.26);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .menu-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .menu-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 248, 238, 0.06);
+    }
+    .menu-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.12);
+      color: #86efac;
+    }
+    .menu-tag.spicy { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
+    .menu-tag.sig { background: rgba(245, 166, 35, 0.16); color: var(--gold-bright); }
+    .add-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(245, 166, 35, 0.16);
+      border: 1px solid rgba(245, 166, 35, 0.4);
+      color: var(--gold-bright);
+      font-weight: 800;
+      font-size: 0.8rem;
+      transition: all 0.2s;
+    }
+    .add-btn:hover {
+      background: var(--gold);
+      color: #160e02;
+    }
+
+    /* Build Your Choice Pan */
+    .builder-box {
+      background: linear-gradient(145deg, rgba(22, 49, 34, 0.92), rgba(10, 26, 18, 0.96));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+    }
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+    .tier-btn {
+      padding: 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.04);
+      text-align: start;
+      transition: all 0.2s;
+    }
+    .tier-btn.active {
+      border-color: var(--gold);
+      background: rgba(245, 166, 35, 0.14);
+      box-shadow: 0 8px 24px rgba(245, 166, 35, 0.2);
+    }
+    .tier-name { font-weight: 800; font-size: 1rem; color: var(--cream); }
+    .tier-price { font-weight: 800; font-size: 1.25rem; color: var(--gold-bright); margin-top: 4px; }
+
+    .topping-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .topping-chip {
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.04);
+      color: var(--cream-2);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .topping-chip.selected {
+      background: var(--gold);
+      color: #160e02;
+      border-color: var(--gold);
+    }
+
+    .builder-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .gal-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      cursor: pointer;
+      background: var(--bg-card-solid);
+    }
+    .gal-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .gal-card:hover img { transform: scale(1.06); }
+    .gal-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 16px 14px;
+      background: linear-gradient(180deg, transparent, rgba(5, 16, 10, 0.92));
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--cream);
+    }
+
+    /* Loyalty Banner */
+    .loyalty-card {
+      background:
+        radial-gradient(500px 300px at 90% 20%, rgba(245, 166, 35, 0.22), transparent 65%),
+        linear-gradient(135deg, #102a1d 0%, #091a12 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .loyalty-form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .loyalty-form input {
+      flex: 1 1 200px;
+      padding: 14px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(7, 22, 15, 0.75);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .rev-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .rev-stars { color: var(--gold-bright); letter-spacing: 2px; font-size: 0.95rem; }
+    .rev-text { font-size: 0.9rem; color: var(--cream-2); line-height: 1.6; }
+    .rev-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 700;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 248, 238, 0.06);
+    }
+
+    /* Location & Contact */
+    .loc-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    .loc-info {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .info-row:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .info-lbl { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); font-weight: 800; }
+    .info-val { font-size: 0.98rem; font-weight: 700; color: var(--cream); }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .social-pill {
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(255, 248, 238, 0.06);
+      border: 1px solid var(--border-soft);
+      font-size: 0.84rem;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .social-pill:hover { border-color: var(--gold); color: var(--gold-bright); transform: translateY(-1px); }
+
+    .map-frame {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      min-height: 360px;
+      background: var(--bg-card-solid);
+    }
+    .map-frame iframe { width: 100%; height: 100%; min-height: 360px; border: 0; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 36px 0 46px;
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    .foot-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Slide-out Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(6px);
+      z-index: 120;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      inset-inline-end: 0;
+      height: 100%;
+      width: min(440px, 100vw);
+      background: #0a1d14;
+      border-inline-start: 1px solid var(--border);
+      z-index: 130;
+      transform: translateX(105%);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.65);
+    }
+    html[dir="rtl"] .cart-drawer { transform: translateX(-105%); }
+    .cart-drawer.open { transform: translateX(0) !important; }
+    .drawer-head {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cart-item {
+      background: rgba(255, 248, 238, 0.04);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 999px;
+      padding: 4px 8px;
+    }
+    .qty-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: rgba(245, 166, 35, 0.2);
+      color: var(--gold-bright);
+      font-weight: 800;
+    }
+    .drawer-foot {
+      padding: 18px 22px 24px;
+      border-top: 1px solid var(--border-soft);
+      background: rgba(6, 18, 12, 0.95);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .drawer-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: rgba(255, 248, 238, 0.05);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .drawer-input:focus { border-color: var(--gold); }
+    .order-mode-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .mode-pill {
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--cream-2);
+    }
+    .mode-pill.active { background: var(--gold); color: #160e02; border-color: var(--gold); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 10, 7, 0.92);
+      backdrop-filter: blur(10px);
+      z-index: 150;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: min(980px, 94vw);
+      max-height: 85vh;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #143323;
+      border: 1px solid var(--gold);
+      color: var(--cream);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      z-index: 160;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .hero-grid, .cat-banner, .loyalty-card, .loc-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .floating-emblem { width: 74px; height: 74px; top: -14px; inset-inline-end: 10px; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 104px 0 48px; }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .stat-card { padding: 10px 10px; }
+      .stat-val { font-size: 1.1rem; }
+      .tier-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .builder-box { padding: 20px; }
+      .loyalty-card { padding: 24px 20px; }
+      .brand-sub { display: none; }
+      input { font-size: 16px !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Navbar -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <img src="/images/brand-highlight.jpg" alt="ChitChat Coffee & Melty Cheese Pans Logo" class="brand-logo" />
+      <div class="brand-text">
+        <span class="brand-name">ChitChat</span>
+        <span class="brand-sub" data-i18n="brandSub">Coffee &amp; Melty Cheese Pans</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#menu" data-i18n="navMenu">Full Menu</a>
+      <a href="#builder" data-i18n="navBuilder">Your Choice Pan</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#reviews" data-i18n="navReviews">Reviews</a>
+      <a href="#location" data-i18n="navLocation">Location &amp; 24h</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">عربي</button>
+      <button class="cart-nav-btn" onclick="openCart()">
+        <span data-i18n="navOrder">Order</span>
+        <span class="cart-badge" id="navCartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">Open 24 Hours · Mall El Moaz, Sheikh Zayed</span>
+          </div>
+          <h1 data-i18n="heroTitle">Your Mood, Your Taste, <span class="accent">Your Place.</span></h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            100% fresh Baladi beef &amp; crispy chicken sizzling in our signature melted cheese sauce — paired with specialty espresso, modern Turkish coffee, frappes, milkshakes &amp; sundaes. Order direct with zero app commissions.
+          </p>
+          <div class="hero-ctas">
+            <a href="#menu" class="btn-primary" data-i18n="ctaMenu">Explore Menu &amp; Order</a>
+            <a href="#builder" class="btn-secondary" data-i18n="ctaBuilder">Build Your Pan</a>
+            <a href="/menu/ChitChat-Official-Menu.pdf" target="_blank" rel="noopener" class="btn-secondary" data-i18n="ctaPdf">Official Menu PDF ↗</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-val">5.0 ★</div>
+              <div class="stat-lbl" data-i18n="statRating">Google Rating</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">24/7</div>
+              <div class="stat-lbl" data-i18n="statHours">Sat – Thu Open</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">100%</div>
+              <div class="stat-lbl" data-i18n="statBeef">Baladi Beef</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-emblem">
+            <img src="/images/brand-highlight.jpg" alt="ChitChat Official Emblem" />
+          </div>
+          <div class="hero-main-img">
+            <img src="/images/melty-cheese-pan.jpg" alt="ChitChat Melty Cheese Beef Pans" />
+            <div class="img-cap" data-i18n="capPans">Signature Melty Cheese Pans · 100% Baladi Beef</div>
+          </div>
+          <div class="hero-sub-grid">
+            <div class="hero-sub-card">
+              <img src="/images/espresso-hot.jpg" alt="ChitChat Espresso Hot Drinks" />
+              <div class="img-cap" data-i18n="capCoffee">Real Espresso Shots</div>
+            </div>
+            <div class="hero-sub-card">
+              <img src="/images/chitchat-frappe.jpg" alt="ChitChat Frappes" />
+              <div class="img-cap" data-i18n="capFrappe">14 Signature Frappes</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Highlights Strip -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-items">
+        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust1">Mall El Moaz — Rawdat Zayed, Sheikh Zayed</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust2">Direct WhatsApp Delivery &amp; Pickup (0% Commission)</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust3">Family-Friendly Atmosphere &amp; Chic Seating</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust4">5,390+ Facebook Community &amp; Loyalty Rewards</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Interactive Menu -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="menuEyebrow">OFFICIAL MENU · LIVE PRICES (EGP)</div>
+          <h2 class="sec-title" data-i18n="menuTitle">Sizzling Cheese Pans &amp; Specialty Coffee</h2>
+          <p class="sec-sub" data-i18n="menuSub">Every item and price straight from ChitChat's official menu. Tap + Add to build your direct WhatsApp order.</p>
+        </div>
+        <a href="/menu/ChitChat-Official-Menu.pdf" target="_blank" rel="noopener" class="btn-secondary" data-i18n="menuPdfBtn">View Printed Menu PDF ↗</a>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="cat-tabs" id="catTabs"></div>
+        <div class="menu-search">
+          <input type="search" id="menuSearchInput" placeholder="Search pans, latte, frappe, lotus..." oninput="renderMenu()" />
+        </div>
+      </div>
+
+      <div id="catBannerSlot"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- Build Your Choice Pan -->
+  <section id="builder" class="section">
+    <div class="container">
+      <div class="builder-box">
+        <div class="sec-eyebrow" data-i18n="builderEyebrow">YOUR CHOICE PAN · طاستك على كيفك</div>
+        <h2 class="sec-title" data-i18n="builderTitle">Craft Your Own Melty Cheese Pan</h2>
+        <p class="sec-sub" data-i18n="builderSub">Choose 2, 3, or 4 premium fillings melted into our signature house cheese sauce — freshly baked to order.</p>
+
+        <div class="tier-grid" id="tierGrid">
+          <button class="tier-btn active" onclick="selectTier(2, 229, this)">
+            <div class="tier-name" data-i18n="tier2">2 Items Pan · إضافتين</div>
+            <div class="tier-price">229 EGP</div>
+          </button>
+          <button class="tier-btn" onclick="selectTier(3, 249, this)">
+            <div class="tier-name" data-i18n="tier3">3 Items Pan · ثلاث إضافات</div>
+            <div class="tier-price">249 EGP</div>
+          </button>
+          <button class="tier-btn" onclick="selectTier(4, 269, this)">
+            <div class="tier-name" data-i18n="tier4">4 Items Pan · أربع إضافات</div>
+            <div class="tier-price">269 EGP</div>
+          </button>
+        </div>
+
+        <div style="font-size:0.86rem; font-weight:700; color:var(--gold-bright); margin-bottom:12px;" id="builderHint">
+          Select up to 2 fillings (0 / 2 selected):
+        </div>
+        <div class="topping-grid" id="toppingGrid"></div>
+
+        <div class="builder-footer">
+          <div>
+            <div style="font-size:0.8rem; color:var(--muted);" data-i18n="builderTotalLbl">Custom Pan Total</div>
+            <div style="font-size:1.55rem; font-weight:800; color:var(--gold-bright);" id="builderTotal">229 EGP</div>
+          </div>
+          <button class="btn-primary" onclick="addCustomPanToCart()" data-i18n="builderAddBtn">Add Custom Pan to Order</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Gallery (Real Official Brand Photos) -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="galEyebrow">STRAIGHT FROM OUR KITCHEN &amp; BAR</div>
+          <h2 class="sec-title" data-i18n="galTitle">Real Craft in Every Pan &amp; Cup</h2>
+          <p class="sec-sub" data-i18n="galSub">Official photography from @chitchat.coffee_melty.cheese — tap any photo to view full screen.</p>
+        </div>
+        <a href="https://www.instagram.com/chitchat.coffee_melty.cheese/" target="_blank" rel="noopener" class="btn-secondary">@chitchat.coffee_melty.cheese ↗</a>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Loyalty Program -->
+  <section class="section">
+    <div class="container">
+      <div class="loyalty-card">
+        <div>
+          <div class="sec-eyebrow" data-i18n="loyEyebrow">CHITCHAT REWARDS · برنامج الولاء</div>
+          <h2 class="sec-title" data-i18n="loyTitle">Collect Points on Every Coffee &amp; Cheese Pan</h2>
+          <p class="sec-sub" style="margin-top:8px;" data-i18n="loyDesc">
+            Join ChitChat's official Loyalty Club in Sheikh Zayed to earn points on every visit and unlock free drinks, upgrades, and member-only winter offers.
+          </p>
+        </div>
+        <form class="loyalty-form" onsubmit="joinLoyalty(event)">
+          <input type="tel" id="loyaltyPhone" required placeholder="01x xxxx xxxx" />
+          <button type="submit" class="btn-primary" data-i18n="loyBtn">Join via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified 5-Star Google Reviews -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="revEyebrow">VERIFIED 5.0 ★ GOOGLE REVIEWS</div>
+          <h2 class="sec-title" data-i18n="revTitle">Loved Across El Sheikh Zayed</h2>
+          <p class="sec-sub" data-i18n="revSub">Real 5-star reviews from our guests at Mall El Moaz — rated 5.0 out of 5.0 on Google Maps.</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=30.0439727,30.9881192&query_place_id=ChIJ71FhI1xbWBQRFV41KpgOV0o" target="_blank" rel="noopener" class="btn-secondary" data-i18n="revBtn">Read All on Google Maps ↗</a>
+      </div>
+
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Location, Hours & Socials -->
+  <section id="location" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="locEyebrow">VISIT US ANYTIME</div>
+          <h2 class="sec-title" data-i18n="locTitle">Find ChitChat in Sheikh Zayed</h2>
+        </div>
+      </div>
+
+      <div class="loc-grid">
+        <div class="loc-info">
+          <div class="info-row">
+            <span class="info-lbl" data-i18n="lblAddr">Address</span>
+            <span class="info-val" data-i18n="valAddr">Mall El Moaz, Building A4 (Units 13 &amp; 14), Rawdat Zayed Compound, Second Al Sheikh Zayed, Giza</span>
+          </div>
+          <div class="info-row">
+            <span class="info-lbl" data-i18n="lblHours">Opening Hours</span>
+            <span class="info-val" data-i18n="valHours">Saturday – Thursday: Open 24 Hours<br/>Friday: 12:00 AM – 3:00 AM &amp; 12:00 PM – 11:30 PM</span>
+          </div>
+          <div class="info-row">
+            <span class="info-lbl" data-i18n="lblPhone">Direct Orders &amp; WhatsApp</span>
+            <span class="info-val"><a href="tel:+201280666804" style="color:var(--gold-bright);">012 8066 6804</a></span>
+          </div>
+          <div>
+            <div class="info-lbl" style="margin-bottom:10px;" data-i18n="lblSocials">Official Platforms</div>
+            <div class="social-pills">
+              <a class="social-pill" href="https://wa.me/201280666804" target="_blank" rel="noopener">WhatsApp ↗</a>
+              <a class="social-pill" href="https://www.instagram.com/chitchat.coffee_melty.cheese/" target="_blank" rel="noopener">Instagram ↗</a>
+              <a class="social-pill" href="https://www.facebook.com/ChitChat.Coffee.shop/" target="_blank" rel="noopener">Facebook ↗</a>
+              <a class="social-pill" href="https://www.tiktok.com/@chitchat.coffee.m" target="_blank" rel="noopener">TikTok ↗</a>
+              <a class="social-pill" href="https://www.talabat.com/egypt/restaurant/1128398/chitchat-el-sheikh-zayed-el-hay-12?aid=8075" target="_blank" rel="noopener">Talabat ↗</a>
+              <a class="social-pill" href="https://www.google.com/maps/search/?api=1&query=30.0439727,30.9881192&query_place_id=ChIJ71FhI1xbWBQRFV41KpgOV0o" target="_blank" rel="noopener">Google Maps ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            title="ChitChat Coffee & Melty Cheese Pans Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=30.0439727,30.9881192&z=16&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot-inner">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <img src="/images/brand-highlight.jpg" alt="ChitChat" style="width:32px; height:32px; border-radius:50%; border:1px solid var(--gold);" />
+          <span>© 2026 <strong>ChitChat Coffee &amp; Melty Cheese Pans</strong> · Mall El Moaz, Sheikh Zayed</span>
+        </div>
+        <div>
+          Crafted with care by <a href="https://jiryan.vercel.app/" target="_blank" rel="noopener" style="color:var(--gold-bright); font-weight:700;">Jiryan Software ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" onclick="closeCart()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <div>
+        <div style="font-weight:800; font-size:1.1rem;" data-i18n="cartTitle">Your Direct Order</div>
+        <div style="font-size:0.78rem; color:var(--leaf);" data-i18n="cartSub">0% Commission · Direct to ChitChat WhatsApp</div>
+      </div>
+      <button onclick="closeCart()" style="font-size:1.35rem; color:var(--muted); padding:4px 8px;">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <div class="drawer-foot">
+      <div class="order-mode-row">
+        <button class="mode-pill active" data-mode="Delivery" onclick="setOrderMode('Delivery', this)" data-i18n="modeDel">Delivery</button>
+        <button class="mode-pill" data-mode="Pickup" onclick="setOrderMode('Pickup', this)" data-i18n="modePick">Pickup</button>
+        <button class="mode-pill" data-mode="Dine-In" onclick="setOrderMode('Dine-In', this)" data-i18n="modeDine">Dine-In</button>
+      </div>
+      <input class="drawer-input" id="custName" placeholder="Your Name" />
+      <input class="drawer-input" id="custAddr" placeholder="Address in Sheikh Zayed / Table #" />
+      <div style="display:flex; justify-content:space-between; align-items:center; padding:6px 2px;">
+        <span style="color:var(--muted); font-weight:700;" data-i18n="cartTotal">Total</span>
+        <span style="font-size:1.35rem; font-weight:800; color:var(--gold-bright);" id="cartTotalVal">0 EGP</span>
+      </div>
+      <button class="btn-primary" style="width:100%;" onclick="checkoutWhatsApp()" data-i18n="cartCheckout">Send Order on WhatsApp ↗</button>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const WHATSAPP_NUM = "201280666804";
+
+    const CATEGORIES = [
+      {
+        id: "beef_pans",
+        en: "Beef Pans",
+        ar: "طاسات اللحوم",
+        badgeEn: "100% BALADI BEEF · لحم بلدي 100%",
+        badgeAr: "لحمة بفتيك بلدي 100%",
+        titleEn: "Sizzling Melty Cheese Beef Pans",
+        titleAr: "طاسات اللحوم بالجبنة السايحة",
+        descEn: "Prepared with 100% prime Egyptian Baladi beef, caramelized onions, colorful peppers, and our signature molten house cheese blend.",
+        descAr: "محضرة من أجود قطع لحم البفتيك البلدي 100% مع صوص الجبنة السايحة الخاص بـ ChitChat.",
+        image: "/images/melty-cheese-pan.jpg",
+        items: [
+          { id: "bp-chitchat", en: "ChitChat Signature Pan", ar: "طاسة شيتشات", price: 269, descEn: "House cheese sauce, 100% Baladi beef, pastrami, salami, smoked turkey, bell peppers & onions.", descAr: "صوص الجبنة الخاص، لحم بفتيك بلدي، بسطرمة، سلامي، رومي مدخن، فلفل ألوان وبصل.", tag: "Signature", tagType: "sig" },
+          { id: "bp-fajita", en: "Beef Fajita Pan", ar: "طاسة فاهيتا لحمة", price: 219, descEn: "House cheese sauce, tender Baladi beef strips, sauteed onions & colorful bell peppers.", descAr: "صوص الجبنة الخاص، لحم بفتيك بلدي، بصل وفلفل ألوان.", tag: "Best Seller", tagType: "sig" },
+          { id: "bp-onion", en: "Beef with Caramelized Onions", ar: "طاسة لحمة ببصل مكرمل", price: 219, descEn: "House cheese sauce, 100% Baladi beef & sweet caramelized onions.", descAr: "صوص الجبنة الخاص، لحم بفتيك بلدي وبصل مكرمل.", tag: "100% Baladi" },
+          { id: "bp-sausage", en: "Baladi Beef Sausage Pan", ar: "طاسة سجق بلدي", price: 185, descEn: "House cheese sauce, spiced Baladi beef sausage, onions & bell peppers.", descAr: "صوص الجبنة الخاص، سجق بلدي، بصل وفلفل ألوان." },
+          { id: "bp-texas", en: "Texas Burger Pan", ar: "طاسة تكساس برجر", price: 185, descEn: "House cheese sauce, Baladi beef burger chunks, crunchy pickles & signature Texas sauce.", descAr: "صوص الجبنة الخاص، برجر لحم بلدي، خيار مخلل وتكساس صوص." }
+        ]
+      },
+      {
+        id: "chicken_pans",
+        en: "Chicken & Cold Cuts Pans",
+        ar: "طاسات الفراخ والمتنوعة",
+        badgeEn: "FRESH CHICKEN & COLD CUTS · فراخ فريش",
+        badgeAr: "فراخ طازجة وطاسات متنوعة",
+        titleEn: "Crispy Chicken, Cold Cuts & Cheese Pans",
+        titleAr: "طاسات الفراخ واللحوم الباردة والجبن",
+        descEn: "Fresh crispy or grilled chicken, gourmet cold meats, Quattro Formaggi, and loaded cheese fries — all drenched in warm melty cheese.",
+        descAr: "فراخ مقرمشة ومشوية طازجة، لحوم باردة، مشكل جبن، وبطاطس بالجبنة السايحة.",
+        image: "/images/melty-cheese-pan.jpg",
+        items: [
+          { id: "cp-cordon", en: "Cordon Bleu Pan", ar: "طاسة كوردن بلو", price: 219, descEn: "House cheese sauce, fresh crispy chicken strips, salami & pickles.", descAr: "صوص الجبنة الخاص، استربس طازج، سلامي وخيار مخلل.", tag: "Popular", tagType: "sig" },
+          { id: "cp-super", en: "Super Crunchy Pan", ar: "طاسة سوبر كرانشي", price: 219, descEn: "House cheese sauce, crispy chicken strips, smoked turkey & pickles.", descAr: "صوص الجبنة الخاص، استربس طازج، رومي مدخن وخيار مخلل." },
+          { id: "cp-fajita", en: "Chicken Fajita Pan", ar: "طاسة فاهيتا فراخ", price: 185, descEn: "House cheese sauce, fresh grilled chicken, onions & bell peppers.", descAr: "صوص الجبنة الخاص، فراخ طازجة، بصل وفلفل ألوان." },
+          { id: "cp-strips", en: "Chicken Strips Pan", ar: "طاسة استربس", price: 185, descEn: "House cheese sauce topped with golden crispy chicken strips.", descAr: "صوص الجبنة الخاص وفراخ مقلية طازجة." },
+          { id: "cp-zinger", en: "Spicy Zinger Pan", ar: "طاسة زنجر سبايسي", price: 185, descEn: "House cheese sauce with fiery spicy crispy chicken.", descAr: "صوص الجبنة الخاص وفراخ مقلية حارة طازجة.", tag: "Spicy", tagType: "spicy" },
+          { id: "cm-pastrami", en: "Pastrami Pan", ar: "طاسة بسطرمة", price: 185, descEn: "House cheese sauce, premium pastrami & bell peppers.", descAr: "صوص الجبنة الخاص، بسطرمة وفلفل ألوان." },
+          { id: "cm-salami", en: "Salami Pan", ar: "طاسة سلامي", price: 149, descEn: "House cheese sauce, beef salami & bell peppers.", descAr: "صوص الجبنة الخاص، سلامي وفلفل ألوان." },
+          { id: "cm-pepperoni", en: "Pepperoni Pan", ar: "طاسة بيبروني", price: 149, descEn: "House cheese sauce, crispy pepperoni & bell peppers.", descAr: "صوص الجبنة الخاص، بيبروني وفلفل ألوان." },
+          { id: "cm-turkey", en: "Smoked Turkey Pan", ar: "طاسة رومي مدخن", price: 149, descEn: "House cheese sauce, smoked turkey slices & bell peppers.", descAr: "صوص الجبنة الخاص، رومي مدخن وفلفل ألوان." },
+          { id: "cm-sausage", en: "Hot Dog Sausage Pan", ar: "طاسة سوسيس", price: 149, descEn: "House cheese sauce, sausage slices & bell peppers.", descAr: "صوص الجبنة الخاص، سوسيس وفلفل ألوان." },
+          { id: "vp-quattro", en: "Quattro Formaggi Pan", ar: "طاسة مشكل جبن", price: 149, descEn: "House cheese sauce, cheddar, roquefort, kiri & stretchy mozzarella.", descAr: "صوص الجبنة الخاص، جبن شيدر، ريكفورد، جبن كيري وموزاريلا.", tag: "4 Cheeses", tagType: "sig" },
+          { id: "vp-fries", en: "Melty Cheese French Fries", ar: "طاسة بطاطس بالجبنة", price: 95, descEn: "Crispy golden fries smothered in ChitChat's warm cheese sauce.", descAr: "صوص الجبنة الخاص مع بطاطس مقلية مقرمشة." }
+        ]
+      },
+      {
+        id: "hot_coffee",
+        en: "Espresso & Turkish",
+        ar: "إسبريسو وقهوة تركي",
+        badgeEn: "REAL ESPRESSO SHOTS · قهوة ومزاج",
+        badgeAr: "إسبريسو أصلي وقهوة تركي بنكهات",
+        titleEn: "Specialty Espresso & Modern Turkish Coffee",
+        titleAr: "مشروبات الإسبريسو والقهوة التركي والشتاء",
+        descEn: "Freshly pulled espresso shots, flavored Turkish coffee (Lotus, Pistachio, Nutella, Hazelnut), and cozy winter classics.",
+        descAr: "إسبريسو طازج وقهوة تركي بنكهات اللوتس والبيستاشيو والنوتيلا والبندق ومشروبات الشتاء الدافئة.",
+        image: "/images/espresso-hot.jpg",
+        items: [
+          { id: "hc-pist-latte", en: "Pistachio Latte", ar: "لاتيه بيستاشيو", price: 90, descEn: "Velvety steamed milk, espresso shot & rich pistachio cream.", descAr: "إسبريسو مع حليب وكريمة الفستق الغنية.", tag: "House Favorite", tagType: "sig" },
+          { id: "hc-spanish", en: "Spanish Latte", ar: "سبانيش لاتيه", price: 80, descEn: "Rich espresso balanced with sweet condensed milk & silky foam.", descAr: "إسبريسو غني مع حليب مكثف محلى وفوم ناعم." },
+          { id: "hc-caramel", en: "Caramel Latte", ar: "لاتيه كراميل", price: 80, descEn: "Creamy latte drizzled with warm golden caramel.", descAr: "لاتيه كريمي بصوص الكراميل الدافئ." },
+          { id: "hc-mocha", en: "Mocha / White Mocha", ar: "موكا / وايت موكا", price: 80, descEn: "Espresso blended with rich dark or white chocolate.", descAr: "إسبريسو مع شوكولاتة داكنة أو بيضاء." },
+          { id: "hc-latte", en: "Caffe Latte / Cappuccino", ar: "لاتيه / كابتشينو", price: 70, descEn: "Classic double-balanced espresso with steamed microfoam.", descAr: "إسبريسو كلاسيك مع حليب مبخر وفوم غني." },
+          { id: "hc-flat", en: "Flat White / Cortado / Macchiato", ar: "فلات وايت / كورتادو / ميكاتو", price: 60, descEn: "Bold, smooth espresso-forward craft coffee.", descAr: "قهوة إسبريسو مركزة بقوام متوازن." },
+          { id: "hc-esp", en: "Espresso / Turkish Coffee (Double)", ar: "إسبريسو / قهوة تركي دبل", price: 60, descEn: "Single 40 EGP · Double 60 EGP. Rich crema and bold aroma.", descAr: "سنجل 40 ج · دبل 60 ج. مذاق غني وأصيل." },
+          { id: "hc-nutella-c", en: "Nutella / Pistachio Turkish Coffee", ar: "قهوة نوتيلا / قهوة فستق", price: 85, descEn: "Traditional Turkish coffee elevated with creamy Nutella or pistachio.", descAr: "قهوة تركي أصيلة مع نوتيلا أو فستق وكريمة.", tag: "Specialty", tagType: "sig" },
+          { id: "hc-lotus-c", en: "Lotus / Hazelnut Turkish Coffee", ar: "قهوة لوتس / قهوة بندق", price: 80, descEn: "Aromatic Turkish coffee infused with Lotus Biscoff or roasted hazelnut.", descAr: "قهوة تركي بنكهة اللوتس أو البندق المحمص." },
+          { id: "hc-french", en: "French Coffee", ar: "قهوة فرنساوي", price: 60, descEn: "Smooth, creamy French-style milk coffee.", descAr: "قهوة فرنساوي ناعمة بالحليب." },
+          { id: "hc-hot-lotus", en: "Hot Lotus / Hot Oreo", ar: "هوت لوتس / هوت أوريو", price: 85, descEn: "Decadent winter cup topped with whipped cream & cookie crumble.", descAr: "مشروب شتوي غني بالكريمة وبسكويت اللوتس أو الأوريو.", tag: "Winter Hit", tagType: "sig" },
+          { id: "hc-hot-choc", en: "Hot Chocolate", ar: "هوت شوكليت", price: 70, descEn: "Thick velvety cocoa topped with whipped cream.", descAr: "شوكولاتة ساخنة غنية بقوام كريمي." },
+          { id: "hc-sahlab-p", en: "Sahlab Pistachio / Nutella", ar: "سحلب بيستاشيو / سحلب نوتيلا", price: 75, descEn: "Traditional warm Sahlab crowned with pistachio or Nutella.", descAr: "سحلب دافئ فاخر بالفستق أو النوتيلا." },
+          { id: "hc-sahlab", en: "Classic Sahlab / Apple Cider", ar: "سحلب كلاسيك / أبل سيدر", price: 50, descEn: "Cozy winter favorites with cinnamon & warm spices.", descAr: "مشروبات الشتاء الدافئة بالقرفة." },
+          { id: "hc-karak", en: "Karak Tea", ar: "شاي كرك", price: 60, descEn: "Spiced cardamom milk tea brewed slowly.", descAr: "شاي كرك بالحبهان والحليب." },
+          { id: "hc-tea", en: "Classic / Green Tea", ar: "شاي / شاي أخضر", price: 25, descEn: "Freshly brewed hot tea.", descAr: "شاي أحمر أو أخضر طازج." }
+        ]
+      },
+      {
+        id: "frappe_iced",
+        en: "Frappe & Iced Coffee",
+        ar: "فرابيه وآيس كوفي",
+        badgeEn: "BLENDED WITH ESPRESSO · فرابيه شيتشات",
+        badgeAr: "فرابيه وآيس كوفي كيوبس",
+        titleEn: "ChitChat Frappes & Iced Coffee Cubes",
+        titleAr: "فرابيه شيتشات وآيس كوفي كيوبس",
+        descEn: "Rich espresso blended ice-cold into creamy perfection — including our customer-favorite Lotus, Pistachio, Matcha & ChitChat Signature Frappe.",
+        descAr: "خلطة مميزة تجمع بين الإسبريسو الغني والقوام الكريمي المنعش بنكهاتك المفضلة.",
+        image: "/images/chitchat-frappe.jpg",
+        items: [
+          { id: "fr-chitchat", en: "ChitChat Signature Frappe", ar: "فرابيه شيتشات", price: 120, descEn: "Our house-exclusive premium espresso frappe with rich chocolate & caramel drizzle.", descAr: "الفرابيه الخاص بـ ChitChat بخلطة الإسبريسو والشوكولاتة والكراميل.", tag: "Signature", tagType: "sig" },
+          { id: "fr-pistachio", en: "Pistachio Frappe", ar: "فرابيه فستق", price: 120, descEn: "Creamy pistachio blend topped with whipped cream & crushed pistachios.", descAr: "فرابيه فستق كريمي مع قطع الفستق والكريمة.", tag: "Best Seller", tagType: "sig" },
+          { id: "fr-lotus", en: "Lotus Frappe", ar: "فرابيه لوتس", price: 110, descEn: "Beloved by our Google reviewers — rich Biscoff lotus & espresso blend.", descAr: "فرابيه لوتس الغني ببسكويت اللوتس وصوص الكراميل.", tag: "5★ Favorite", tagType: "sig" },
+          { id: "fr-oreo", en: "Oreo / Matcha / Double Espresso Frappe", ar: "فرابيه أوريو / ماتشا / دبل إسبريسو", price: 110, descEn: "Blended ice-cold with whipped cream & signature toppings.", descAr: "فرابيه بارد ومنعش بالكريمة والإضافات." },
+          { id: "fr-coco", en: "Coconut White Chocolate Frappe", ar: "فرابيه جوز هند وايت شوكليت", price: 110, descEn: "Tropical coconut meets creamy white chocolate.", descAr: "مزيج جوز الهند والشوكولاتة البيضاء." },
+          { id: "fr-classic", en: "Caramel / Mocha / White Mocha / Hazelnut / Vanilla Frappe", ar: "فرابيه كراميل / موكا / بندق / فانيليا", price: 90, descEn: "Classic espresso frappes crafted fresh.", descAr: "نكهات الفرابيه الكلاسيكية بالإسبريسو." },
+          { id: "fr-latte", en: "Latte Frappe", ar: "فرابيه لاتيه", price: 85, descEn: "Smooth blended espresso & milk.", descAr: "فرابيه لاتيه كريمي." },
+          { id: "ic-chitchat", en: "Iced Coffee ChitChat", ar: "آيس كوفي شيتشات", price: 100, descEn: "Signature iced coffee cubes with ChitChat house blend.", descAr: "آيس كوفي كيوبس بخلطة شيتشات المميزة.", tag: "Signature", tagType: "sig" },
+          { id: "ic-special", en: "Iced Tiramisu / Matcha / Lotus / Pistachio / Coconut", ar: "آيس تيراميسو / ماتشا / لوتس / فستق", price: 90, descEn: "Chilled espresso cubes poured over specialty flavored milk.", descAr: "مكعبات القهوة المثلجة بنكهات مميزة." },
+          { id: "ic-classic", en: "Iced Caramel / Mocha / White Mocha / Vanilla / Americano", ar: "آيس كراميل / موكا / فانيليا / أمريكانو", price: 80, descEn: "Refreshing iced coffee over ice cubes.", descAr: "قهوة مثلجة منعشة." },
+          { id: "ic-latte", en: "Iced Latte", ar: "آيس لاتيه", price: 70, descEn: "Chilled espresso & cold fresh milk.", descAr: "إسبريسو مع حليب بارد وثلج." }
+        ]
+      },
+      {
+        id: "shakes_sundae",
+        en: "Milkshakes & Sundaes",
+        ar: "ميلك شيك وصانداي",
+        badgeEn: "CREAMY INDULGENCE · ميلك شيك وآيس كريم",
+        badgeAr: "قوام كريمي غني ونكهات متنوعة",
+        titleEn: "ChitChat Milkshakes & Sundae Ice Cream",
+        titleAr: "ميلك شيك شيتشات وصانداي آيس كريم",
+        descEn: "Thick, creamy milkshakes and soft-serve sundaes loaded with Nutella, Lotus, Pistachio, Oreo, Snickers, Bounty & fresh fruit.",
+        descAr: "ميلك شيك وآيس كريم صانداي غني بالنوتيلا واللوتس والبيستاشيو والأوريو والفواكه الطازجة.",
+        image: "/images/milkshake.jpg",
+        items: [
+          { id: "ms-chitchat", en: "ChitChat Signature Milkshake", ar: "ميلك شيك شيتشات", price: 120, descEn: "Our decadent signature shake loaded with toppings.", descAr: "ميلك شيك شيتشات المميز بخلطتنا الخاصة.", tag: "Signature", tagType: "sig" },
+          { id: "ms-choco", en: "Snickers / Bounty / Oreo / Matcha Milkshake", ar: "ميلك شيك سنيكرز / باونتي / أوريو / ماتشا", price: 120, descEn: "Thick ice-cream shake spun with real chocolate bars or matcha.", descAr: "ميلك شيك كريمي غني بالشوكولاتة أو الماتشا." },
+          { id: "ms-van", en: "Vanilla / Pistachio Milkshake", ar: "ميلك شيك فانيليا / فستق", price: 100, descEn: "Silky smooth classic vanilla or rich pistachio.", descAr: "ميلك شيك فانيليا أو فستق كريمي." },
+          { id: "ms-lotus", en: "Lotus Milkshake", ar: "ميلك شيك لوتس", price: 90, descEn: "Spun with Lotus Biscoff spread & crunchy crumbs.", descAr: "ميلك شيك بصوص وبسكويت اللوتس." },
+          { id: "ms-fruit", en: "Mango / Strawberry / Caramel / Blueberry Milkshake", ar: "ميلك شيك مانجو / فراولة / كراميل / بلوبيري", price: 80, descEn: "Fresh fruity or caramel thick shakes.", descAr: "ميلك شيك فواكه طبيعية أو كراميل." },
+          { id: "sd-prem", en: "Sundae Nutella / Lotus / Pistachio / White Chocolate", ar: "صانداي نوتيلا / لوتس / فستق / وايت شوكليت", price: 75, descEn: "Creamy soft-serve sundae drenched in premium sauces.", descAr: "آيس كريم صانداي غني بأفخم الصوصات.", tag: "Best Seller", tagType: "sig" },
+          { id: "sd-oreo", en: "Sundae Oreo", ar: "صانداي أوريو", price: 70, descEn: "Soft-serve topped with crushed Oreo & chocolate fudge.", descAr: "صانداي بقطع الأوريو وصوص الشوكولاتة." },
+          { id: "sd-fruit", en: "Sundae Caramel / Strawberry / Blueberry / Espresso / Peach / Watermelon", ar: "صانداي كراميل / فراولة / بلوبيري / إسبريسو / بطيخ", price: 50, descEn: "Refreshing fruit or espresso-affogato style sundaes.", descAr: "صانداي بنكهات الفواكه أو الإسبريسو." },
+          { id: "sd-van", en: "Classic Vanilla Sundae", ar: "صانداي فانيليا", price: 40, descEn: "Pure creamy vanilla soft-serve.", descAr: "آيس كريم فانيليا كريمي." }
+        ]
+      },
+      {
+        id: "juices_soda",
+        en: "Juices, Smoothies & Soda",
+        ar: "عصائر وسموزي وصودا",
+        badgeEn: "FRESH & REFRESHING · عصائر فريش",
+        badgeAr: "عصائر طبيعية، سموزي وإيطاليان صودا",
+        titleEn: "Fresh Juices, Smoothies & Italian Soda",
+        titleAr: "عصائر فريش، سموزي وإيطاليان صودا",
+        descEn: "100% fresh seasonal juices, power avocado & cashew blends, fruit smoothies, and sparkling Italian sodas.",
+        descAr: "عصائر فواكه طبيعية 100%، أفوكادو بالمكسرات والعسل، سموزي منعش، وإيطاليان صودا.",
+        image: "/images/sundae-icecream.jpg",
+        items: [
+          { id: "fj-avo-cashew", en: "Avocado Cashew Power", ar: "أفوكادو كاجو", price: 135, descEn: "Rich fresh avocado blended with roasted cashews & honey.", descAr: "أفوكادو طازج مع الكاجو والعسل.", tag: "Power Blend", tagType: "sig" },
+          { id: "fj-avo-honey", en: "Avocado Honey / Cashew Juice", ar: "أفوكادو عسل / عصير كاجو", price: 120, descEn: "Creamy fresh avocado with pure honey or cashew milk.", descAr: "أفوكادو بالعسل الطبيعي أو عصير الكاجو." },
+          { id: "fj-kiwi", en: "Fresh Kiwi Juice", ar: "عصير كيوي فريش", price: 100, descEn: "Zesty 100% fresh kiwi.", descAr: "كيوي طازج 100%." },
+          { id: "fj-yogurt", en: "Fruit Yogurt / Blueberry Yogurt", ar: "زبادي فواكه / زبادي بلوبيري", price: 95, descEn: "Chilled blended yogurt with fresh fruit (Honey Yogurt 70 EGP).", descAr: "زبادي خلاط بالفواكه الطازجة." },
+          { id: "fj-mango", en: "Fresh Mango / Guava Milk / Banana Milk", ar: "مانجو فريش / جوافة باللبن / موز باللبن", price: 65, descEn: "Mango 60 EGP · Guava or Banana Milk 65 EGP.", descAr: "عصائر طبيعية طازجة." },
+          { id: "fj-straw", en: "Fresh Strawberry / Lemon Mint", ar: "فراولة فريش / ليمون نعناع", price: 50, descEn: "Crisp, chilled Egyptian classics.", descAr: "فراولة طازجة أو ليمون بالنعناع المنعش." },
+          { id: "sm-trop", en: "Pina Colada / Blue Colada / Passion Smoothie", ar: "سموزي بينا كولادا / بلو كولادا / باشن", price: 85, descEn: "Icy tropical smoothies blended fresh.", descAr: "سموزي استوائي بارد ومنعش." },
+          { id: "sm-fruit", en: "Mango / Strawberry / Lemon / Watermelon / Mix Berry / Peach Smoothie", ar: "سموزي مانجو / فراولة / بطيخ / مكس بيري / خوخ", price: 75, descEn: "Frozen real-fruit smoothies.", descAr: "سموزي فواكه طبيعية مثلج." },
+          { id: "is-rb", en: "Red Bull Flavored Mix", ar: "ريد بول أنواع", price: 100, descEn: "Ice-cold Red Bull infused with your favorite fruit syrup.", descAr: "ريد بول مثلج بنكهات الفواكه المميزة." },
+          { id: "is-soda", en: "Italian Soda (Mojito / Blueberry / Blue Curacao / Cherry Cola / Watermelon)", ar: "إيطاليان صودا (موهيتو / بلوبيري / بلوكوراسو / شيري كولا)", price: 50, descEn: "Sparkling soda with vibrant fruit syrups & fresh mint.", descAr: "صودا فوارة منعشة بنكهات إيطالية." }
+        ]
+      }
+    ];
+
+    const TOPPINGS = [
+      { id: "beef", en: "100% Baladi Beef", ar: "لحم بفتيك بلدي" },
+      { id: "chicken", en: "Fresh Chicken", ar: "فراخ طازجة" },
+      { id: "pastrami", en: "Pastrami", ar: "بسطرمة" },
+      { id: "salami", en: "Salami", ar: "سلامي" },
+      { id: "pepperoni", en: "Pepperoni", ar: "بيبروني" },
+      { id: "turkey", en: "Smoked Turkey", ar: "رومي مدخن" },
+      { id: "sausage", en: "Baladi Sausage", ar: "سجق بلدي" },
+      { id: "mozz", en: "Extra Mozzarella", ar: "جبنة موزاريلا إضافية" },
+      { id: "roq", en: "Roquefort Cheese", ar: "جبن ريكفورد" }
+    ];
+
+    const GALLERY = [
+      { src: "/images/melty-cheese-pan.jpg", en: "Beef Melty Cheese Pans", ar: "طاسات اللحوم بالجبنة السايحة" },
+      { src: "/images/espresso-hot.jpg", en: "Espresso Hot Drinks", ar: "مشروبات الإسبريسو الساخنة" },
+      { src: "/images/turkish-coffee.jpg", en: "Modern Turkish Coffee", ar: "القهوة التركي بنكهات عصرية" },
+      { src: "/images/winter-drinks.jpg", en: "Winter Warm Collection", ar: "مشروبات الشتاء الدافئة" },
+      { src: "/images/chitchat-frappe.jpg", en: "ChitChat Espresso Frappes", ar: "فرابيه شيتشات بالإسبريسو" },
+      { src: "/images/milkshake.jpg", en: "Creamy Milkshakes", ar: "ميلك شيك شيتشات الكريمي" },
+      { src: "/images/sundae-icecream.jpg", en: "Sundae Ice Cream", ar: "صانداي آيس كريم" },
+      { src: "/images/cafe-experience.jpg", en: "Mall El Moaz Storefront", ar: "فرع مول المعز — الشيخ زايد" },
+      { src: "/images/talabat-cover.jpg", en: "ChitChat Experience", ar: "تجربة شيتشات الشيخ زايد" }
+    ];
+
+    const REVIEWS = [
+      { author: "Abdalla Serag", text: "The food, service, atmosphere, staff, cleanliness, and so much more! The ambiance and the place were so wonderful that we didn't want to leave. It's a place worth experiencing in every way." },
+      { author: "Mohammed Khatab", text: "One of those beautiful places that's definitely worth a visit! The place is clean and chic, the atmosphere is calm and relaxing, the coffee is excellent, and the service is very respectful." },
+      { author: "Dina Khalifa", text: "The most delicious Lotus Frappe drink I've ever had — a masterpiece, a masterpiece, a masterpiece!" },
+      { author: "Ali Weka", text: "Wow, these new places will be a game-changer in Sheikh Zayed! Wishing you continued success and even more expansions!" },
+      { author: "Ahmed ElAlfy", text: "The quality is amazing and the prices are also very reasonable. I love this place and will definitely be back." },
+      { author: "Ahmed El-Rafie", text: "Best taste, quality and service. Very good for families." }
+    ];
+
+    const I18N = {
+      en: {
+        brandSub: "Coffee & Melty Cheese Pans",
+        navMenu: "Full Menu",
+        navBuilder: "Your Choice Pan",
+        navGallery: "Gallery",
+        navReviews: "Reviews",
+        navLocation: "Location & 24h",
+        navOrder: "Order",
+        heroBadge: "Open 24 Hours · Mall El Moaz, Sheikh Zayed",
+        heroTitle: 'Your Mood, Your Taste, <span class="accent">Your Place.</span>',
+        heroDesc: "100% fresh Baladi beef & crispy chicken sizzling in our signature melted cheese sauce — paired with specialty espresso, modern Turkish coffee, frappes, milkshakes & sundaes. Order direct with zero app commissions.",
+        ctaMenu: "Explore Menu & Order",
+        ctaBuilder: "Build Your Pan",
+        ctaPdf: "Official Menu PDF ↗",
+        statRating: "Google Rating",
+        statHours: "Sat – Thu Open",
+        statBeef: "Baladi Beef",
+        capPans: "Signature Melty Cheese Pans · 100% Baladi Beef",
+        capCoffee: "Real Espresso Shots",
+        capFrappe: "14 Signature Frappes",
+        trust1: "Mall El Moaz — Rawdat Zayed, Sheikh Zayed",
+        trust2: "Direct WhatsApp Delivery & Pickup (0% Commission)",
+        trust3: "Family-Friendly Atmosphere & Chic Seating",
+        trust4: "5,390+ Facebook Community & Loyalty Rewards",
+        menuEyebrow: "OFFICIAL MENU · LIVE PRICES (EGP)",
+        menuTitle: "Sizzling Cheese Pans & Specialty Coffee",
+        menuSub: "Every item and price straight from ChitChat's official menu. Tap + Add to build your direct WhatsApp order.",
+        menuPdfBtn: "View Printed Menu PDF ↗",
+        builderEyebrow: "YOUR CHOICE PAN · طاستك على كيفك",
+        builderTitle: "Craft Your Own Melty Cheese Pan",
+        builderSub: "Choose 2, 3, or 4 premium fillings melted into our signature house cheese sauce — freshly baked to order.",
+        tier2: "2 Items Pan · إضافتين",
+        tier3: "3 Items Pan · ثلاث إضافات",
+        tier4: "4 Items Pan · أربع إضافات",
+        builderTotalLbl: "Custom Pan Total",
+        builderAddBtn: "Add Custom Pan to Order",
+        galEyebrow: "STRAIGHT FROM OUR KITCHEN & BAR",
+        galTitle: "Real Craft in Every Pan & Cup",
+        galSub: "Official photography from @chitchat.coffee_melty.cheese — tap any photo to view full screen.",
+        loyEyebrow: "CHITCHAT REWARDS · برنامج الولاء",
+        loyTitle: "Collect Points on Every Coffee & Cheese Pan",
+        loyDesc: "Join ChitChat's official Loyalty Club in Sheikh Zayed to earn points on every visit and unlock free drinks, upgrades, and member-only winter offers.",
+        loyBtn: "Join via WhatsApp",
+        revEyebrow: "VERIFIED 5.0 ★ GOOGLE REVIEWS",
+        revTitle: "Loved Across El Sheikh Zayed",
+        revSub: "Real 5-star reviews from our guests at Mall El Moaz — rated 5.0 out of 5.0 on Google Maps.",
+        revBtn: "Read All on Google Maps ↗",
+        locEyebrow: "VISIT US ANYTIME",
+        locTitle: "Find ChitChat in Sheikh Zayed",
+        lblAddr: "Address",
+        valAddr: "Mall El Moaz, Building A4 (Units 13 & 14), Rawdat Zayed Compound, Second Al Sheikh Zayed, Giza",
+        lblHours: "Opening Hours",
+        valHours: "Saturday – Thursday: Open 24 Hours<br/>Friday: 12:00 AM – 3:00 AM &amp; 12:00 PM – 11:30 PM",
+        lblPhone: "Direct Orders & WhatsApp",
+        lblSocials: "Official Platforms",
+        cartTitle: "Your Direct Order",
+        cartSub: "0% Commission · Direct to ChitChat WhatsApp",
+        modeDel: "Delivery",
+        modePick: "Pickup",
+        modeDine: "Dine-In",
+        cartTotal: "Total",
+        cartCheckout: "Send Order on WhatsApp ↗"
+      },
+      ar: {
+        brandSub: "قهوة وطاسات جبنة سايحة",
+        navMenu: "المنيو الكامل",
+        navBuilder: "طاستك على كيفك",
+        navGallery: "الصور",
+        navReviews: "آراء العملاء",
+        navLocation: "الموقع والمواعيد",
+        navOrder: "طلبك",
+        heroBadge: "مفتوح 24 ساعة · مول المعز، الشيخ زايد",
+        heroTitle: 'قهوة ومزاج <span class="accent">وطاسات جبنة سايحة.</span>',
+        heroDesc: "طاسات جبنة سايحة بلحمة بفتيك بلدي 100% وفراخ فريش — مع إسبريسو أصلي، قهوة تركي بنكهات عصرية، فرابيه، ميلك شيك وصانداي. اطلب مباشرة على واتساب بدون أي عمولات.",
+        ctaMenu: "تصفح المنيو واطلب الآن",
+        ctaBuilder: "اصنع طاستك على كيفك",
+        ctaPdf: "المنيو الرسمي PDF ↗",
+        statRating: "تقييم جوجل",
+        statHours: "مفتوح السبت–الخميس",
+        statBeef: "لحم بلدي 100%",
+        capPans: "طاسات الجبنة السايحة · لحمة بفتيك بلدي 100%",
+        capCoffee: "شوتات إسبريسو أصلية",
+        capFrappe: "14 نكهة فرابيه مميزة",
+        trust1: "مول المعز – كمبوند روض زايد – الشيخ زايد",
+        trust2: "طلب مباشر على واتساب توصيل واستلام بدون عمولة",
+        trust3: "أجواء شيك وهادئة ومناسبة للعائلات",
+        trust4: "أكثر من 5,390 متابع وبرنامج نقاط الولاء",
+        menuEyebrow: "المنيو الرسمي · الأسعار بالجنيه المصري",
+        menuTitle: "طاسات الجبنة السايحة والقهوة المختصة",
+        menuSub: "جميع الأصناف والأسعار من منيو ChitChat الرسمي. اضغط + إضافة لتجهيز طلبك مباشرة.",
+        menuPdfBtn: "عرض المنيو المطبوع PDF ↗",
+        builderEyebrow: "طاستك على كيفك · YOUR CHOICE PAN",
+        builderTitle: "اصنع طاسة الجبنة السايحة على مزاجك",
+        builderSub: "اختار 2 أو 3 أو 4 إضافات من اختيارك مع صوص الجبنة السايحة الخاص بـ ChitChat.",
+        tier2: "إضافتين · 2 Items",
+        tier3: "ثلاث إضافات · 3 Items",
+        tier4: "أربع إضافات · 4 Items",
+        builderTotalLbl: "إجمالي طاستك",
+        builderAddBtn: "أضف طاستك للطلب",
+        galEyebrow: "من مطبخنا والبار مباشرة",
+        galTitle: "الجودة في كل طاسة وكل كوب",
+        galSub: "صور حقيقية من حسابنا الرسمي @chitchat.coffee_melty.cheese — اضغط على أي صورة للتكبير.",
+        loyEyebrow: "برنامج الولاء · CHITCHAT REWARDS",
+        loyTitle: "جمع نقاط على كل قهوة وطاسة جبنة سايحة",
+        loyDesc: "سجّل في برنامج الولاء الرسمي لـ ChitChat في الشيخ زايد واستفد من تجميع النقاط والعروض الحصرية.",
+        loyBtn: "سجّل عبر واتساب",
+        revEyebrow: "تقييم 5.0 ★ حقيقي على خرائط جوجل",
+        revTitle: "آراء ضيوفنا في الشيخ زايد",
+        revSub: "تقييمات حقيقية 5 نجوم لضيوفنا في مول المعز — تقييم كامل 5.0 من 5 على جوجل.",
+        revBtn: "اقرأ كل التقييمات على جوجل ↗",
+        locEyebrow: "نوّرنا في أي وقت",
+        locTitle: "موقع شيتشات في الشيخ زايد",
+        lblAddr: "العنوان",
+        valAddr: "مول المعز، مبنى A4 (وحدات 13 و 14) – كمبوند روض زايد – الشيخ زايد، الجيزة",
+        lblHours: "مواعيد العمل",
+        valHours: "السبت – الخميس: مفتوح 24 ساعة<br/>الجمعة: 12 ص – 3 ص و 12 ظ – 11:30 م",
+        lblPhone: "الطلب المباشر والواتساب",
+        lblSocials: "صفحاتنا الرسمية",
+        cartTitle: "سلة طلبك المباشر",
+        cartSub: "بدون عمولة · يُرسل مباشرة إلى واتساب ChitChat",
+        modeDel: "توصيل",
+        modePick: "استلام",
+        modeDine: "صالة",
+        cartTotal: "الإجمالي",
+        cartCheckout: "إرسال الطلب على واتساب ↗"
+      }
+    };
+
+    let lang = "en";
+    let activeCat = "beef_pans";
+    let cart = [];
+    let orderMode = "Delivery";
+    let builderMax = 2;
+    let builderPrice = 229;
+    let selectedToppings = [];
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2300);
+    }
+
+    function toggleLang() {
+      lang = lang === "en" ? "ar" : "en";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.getElementById("langToggle").textContent = lang === "en" ? "عربي" : "EN";
+      document.getElementById("menuSearchInput").placeholder = lang === "en"
+        ? "Search pans, latte, frappe, lotus..."
+        : "ابحث عن طاسة، لاتيه، فرابيه، لوتس...";
+      document.getElementById("custName").placeholder = lang === "en" ? "Your Name" : "الاسم";
+      document.getElementById("custAddr").placeholder = lang === "en" ? "Address in Sheikh Zayed / Table #" : "العنوان في الشيخ زايد / رقم الترابيزة";
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.getAttribute("data-i18n");
+        if (I18N[lang][k]) el.innerHTML = I18N[lang][k];
+      });
+      renderTabs();
+      renderMenu();
+      renderToppings();
+      renderGallery();
+      renderCart();
+    }
+
+    function renderTabs() {
+      document.getElementById("catTabs").innerHTML = CATEGORIES.map(c => `
+        <button class="cat-tab ${c.id === activeCat ? "active" : ""}" onclick="selectCat('${c.id}')">
+          ${lang === "en" ? c.en : c.ar}
+        </button>
+      `).join("");
+    }
+
+    function selectCat(id) {
+      activeCat = id;
+      renderTabs();
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const q = (document.getElementById("menuSearchInput").value || "").trim().toLowerCase();
+      const cat = CATEGORIES.find(c => c.id === activeCat) || CATEGORIES[0];
+      const bannerEl = document.getElementById("catBannerSlot");
+
+      let items = [];
+      if (q) {
+        bannerEl.innerHTML = "";
+        CATEGORIES.forEach(c => {
+          c.items.forEach(it => {
+            const hay = (it.en + " " + it.ar + " " + it.descEn + " " + it.descAr).toLowerCase();
+            if (hay.includes(q)) items.push(it);
+          });
+        });
+      } else {
+        bannerEl.innerHTML = `
+          <div class="cat-banner">
+            <img src="${cat.image}" alt="${cat.en}" class="cat-banner-img" />
+            <div class="cat-banner-body">
+              <span class="cat-banner-badge">${lang === "en" ? cat.badgeEn : cat.badgeAr}</span>
+              <h3 class="cat-banner-title">${lang === "en" ? cat.titleEn : cat.titleAr}</h3>
+              <p class="cat-banner-desc">${lang === "en" ? cat.descEn : cat.descAr}</p>
+            </div>
+          </div>
+        `;
+        items = cat.items;
+      }
+
+      if (!items.length) {
+        document.getElementById("menuGrid").innerHTML = `
+          <div style="grid-column:1/-1; text-align:center; padding:36px; color:var(--muted);">
+            ${lang === "en" ? "No matching menu items found." : "لم يتم العثور على أصناف مطابقة."}
+          </div>
+        `;
+        return;
+      }
+
+      document.getElementById("menuGrid").innerHTML = items.map(it => `
+        <article class="menu-card">
+          <div>
+            <div class="menu-card-top">
+              <div>
+                <div class="menu-item-name">${lang === "en" ? it.en : it.ar}</div>
+                <div class="menu-item-ar">${lang === "en" ? it.ar : it.en}</div>
+              </div>
+              <div class="menu-price">${it.price} ${lang === "en" ? "EGP" : "ج"}</div>
+            </div>
+            <p class="menu-desc" style="margin-top:8px;">${lang === "en" ? it.descEn : it.descAr}</p>
+          </div>
+          <div class="menu-card-foot">
+            ${it.tag ? `<span class="menu-tag ${it.tagType || ""}">${it.tag}</span>` : `<span></span>`}
+            <button class="add-btn" onclick="addToCart('${it.id}', '${it.en.replace(/'/g, "\\'")}', '${it.ar.replace(/'/g, "\\'")}', ${it.price})">
+              ${lang === "en" ? "+ Add" : "+ إضافة"}
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function selectTier(max, price, btn) {
+      builderMax = max;
+      builderPrice = price;
+      if (selectedToppings.length > max) selectedToppings = selectedToppings.slice(0, max);
+      document.querySelectorAll(".tier-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("builderTotal").textContent = `${price} ${lang === "en" ? "EGP" : "ج"}`;
+      renderToppings();
+    }
+
+    function toggleTopping(id) {
+      if (selectedToppings.includes(id)) {
+        selectedToppings = selectedToppings.filter(x => x !== id);
+      } else {
+        if (selectedToppings.length >= builderMax) {
+          showToast(lang === "en" ? `Max ${builderMax} fillings for this tier` : `الحد الأقصى ${builderMax} إضافات لهذه الطاسة`);
+          return;
+        }
+        selectedToppings.push(id);
+      }
+      renderToppings();
+    }
+
+    function renderToppings() {
+      document.getElementById("builderHint").textContent = lang === "en"
+        ? `Select up to ${builderMax} fillings (${selectedToppings.length} / ${builderMax} selected):`
+        : `اختر حتى ${builderMax} إضافات (تم اختيار ${selectedToppings.length} من ${builderMax}):`;
+      document.getElementById("builderTotal").textContent = `${builderPrice} ${lang === "en" ? "EGP" : "ج"}`;
+      document.getElementById("toppingGrid").innerHTML = TOPPINGS.map(t => `
+        <button class="topping-chip ${selectedToppings.includes(t.id) ? "selected" : ""}" onclick="toggleTopping('${t.id}')">
+          ${lang === "en" ? t.en : t.ar}
+        </button>
+      `).join("");
+    }
+
+    function addCustomPanToCart() {
+      if (!selectedToppings.length) {
+        showToast(lang === "en" ? "Please pick at least 1 filling first!" : "اختر إضافة واحدة على الأقل أولاً!");
+        return;
+      }
+      const namesEn = selectedToppings.map(id => TOPPINGS.find(t => t.id === id)?.en).join(" + ");
+      const namesAr = selectedToppings.map(id => TOPPINGS.find(t => t.id === id)?.ar).join(" + ");
+      const cid = "custom-" + builderMax + "-" + selectedToppings.slice().sort().join("-");
+      addToCart(cid, `Your Choice Pan (${namesEn})`, `طاستك على كيفك (${namesAr})`, builderPrice);
+      openCart();
+    }
+
+    function addToCart(id, en, ar, price) {
+      const existing = cart.find(c => c.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, en, ar, price, qty: 1 });
+      renderCart();
+      showToast(lang === "en" ? `Added ${en}` : `تمت إضافة ${ar}`);
+    }
+
+    function changeQty(idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      renderCart();
+    }
+
+    function setOrderMode(mode, btn) {
+      orderMode = mode;
+      document.querySelectorAll(".mode-pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function renderCart() {
+      const count = cart.reduce((s, c) => s + c.qty, 0);
+      const total = cart.reduce((s, c) => s + c.qty * c.price, 0);
+      document.getElementById("navCartCount").textContent = count;
+      document.getElementById("cartTotalVal").textContent = `${total} ${lang === "en" ? "EGP" : "ج"}`;
+
+      const box = document.getElementById("cartItems");
+      if (!cart.length) {
+        box.innerHTML = `<div style="text-align:center; padding:42px 12px; color:var(--muted); font-size:0.9rem;">${lang === "en" ? "Your order bag is empty. Add your favorite Melty Cheese Pans or Coffee from the menu!" : "سلة الطلب فارغة. أضف طاسات الجبنة السايحة أو قهوتك المفضلة من المنيو!"}</div>`;
+        return;
+      }
+      box.innerHTML = cart.map((c, i) => `
+        <div class="cart-item">
+          <div style="min-width:0;">
+            <div style="font-weight:700; font-size:0.9rem;">${lang === "en" ? c.en : c.ar}</div>
+            <div style="font-size:0.78rem; color:var(--gold-bright); font-weight:700;">${c.price * c.qty} ${lang === "en" ? "EGP" : "ج"}</div>
+          </div>
+          <div class="qty-ctrl">
+            <button class="qty-btn" onclick="changeQty(${i}, -1)">−</button>
+            <span style="font-weight:800; font-size:0.86rem; min-width:18px; text-align:center;">${c.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${i}, 1)">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openCart() {
+      document.getElementById("cartBackdrop").classList.add("open");
+      document.getElementById("cartDrawer").classList.add("open");
+    }
+    function closeCart() {
+      document.getElementById("cartBackdrop").classList.remove("open");
+      document.getElementById("cartDrawer").classList.remove("open");
+    }
+
+    function checkoutWhatsApp() {
+      if (!cart.length) {
+        showToast(lang === "en" ? "Add at least one item first!" : "أضف صنفاً واحداً على الأقل!");
+        return;
+      }
+      const name = (document.getElementById("custName").value || "").trim();
+      const addr = (document.getElementById("custAddr").value || "").trim();
+      const total = cart.reduce((s, c) => s + c.qty * c.price, 0);
+      const lines = cart.map(c => `• ${c.qty}x ${lang === "en" ? c.en : c.ar} (${c.price * c.qty} EGP)`).join("\n");
+      const msg = lang === "en"
+        ? `Hello ChitChat Coffee & Melty Cheese! I'd like to place a direct ${orderMode} order:\n\n${lines}\n\nTotal: ${total} EGP${name ? "\nName: " + name : ""}${addr ? "\nLocation/Table: " + addr : ""}`
+        : `أهلاً ChitChat Coffee & Melty Cheese! أود عمل طلب مباشر (${orderMode}):\n\n${lines}\n\nالإجمالي: ${total} جنيه${name ? "\nالاسم: " + name : ""}${addr ? "\nالعنوان/الترابيزة: " + addr : ""}`;
+      window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    }
+
+    function joinLoyalty(e) {
+      e.preventDefault();
+      const phone = (document.getElementById("loyaltyPhone").value || "").trim();
+      const msg = lang === "en"
+        ? `Hi ChitChat! Please register my number (${phone}) in the ChitChat Loyalty Rewards Program.`
+        : `أهلاً ChitChat! أرغب في تسجيل رقمي (${phone}) في برنامج الولاء وتجميع النقاط.`;
+      window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    }
+
+    function renderGallery() {
+      document.getElementById("galleryGrid").innerHTML = GALLERY.map(g => `
+        <div class="gal-card" onclick="openLightbox('${g.src}')">
+          <img src="${g.src}" alt="${g.en}" loading="lazy" />
+          <div class="gal-overlay">${lang === "en" ? g.en : g.ar}</div>
+        </div>
+      `).join("");
+    }
+
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function renderReviews() {
+      document.getElementById("reviewsGrid").innerHTML = REVIEWS.map(r => `
+        <article class="rev-card">
+          <div>
+            <div class="rev-stars">★★★★★</div>
+            <p class="rev-text" style="margin-top:10px;">"${r.text}"</p>
+          </div>
+          <div class="rev-author">
+            <span>${r.author}</span>
+            <span style="color:var(--leaf);">Verified Google Review</span>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    renderTabs();
+    renderMenu();
+    renderToppings();
+    renderGallery();
+    renderReviews();
+    renderCart();
+  </script>
+</body>
+</html>
