@@ -557,32 +557,6 @@
       line-height: 1.2;
     }
 
-    /* Kinetic Liquid Glass Marquee */
-    .marquee-strip {
-      border-block: 1px solid rgba(255, 255, 255, 0.9);
-      background: rgba(255, 255, 255, 0.48);
-      backdrop-filter: blur(20px);
-      padding: 14px 0;
-      margin: 18px 0 36px;
-      overflow: hidden;
-    }
-    .marquee-track {
-      display: flex;
-      gap: 32px;
-      width: max-content;
-      animation: marquee 24s linear infinite;
-      font-size: 0.83rem;
-      font-weight: 800;
-      color: var(--ink-2);
-    }
-    @keyframes marquee {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
-    }
-    html[dir="rtl"] .marquee-track { animation-direction: reverse; }
-    .trust-item { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
-    .trust-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
-
     /* Sections */
     .section { padding: 38px 0; }
     .sec-head {
@@ -1336,22 +1310,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Luminous Liquid Glass Marquee -->
-    <div class="marquee-strip">
-      <div class="marquee-track">
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust1">Mall El Moaz — Rawdat Zayed, Sheikh Zayed</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust2">Direct WhatsApp Delivery &amp; Pickup (0% Commission)</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust3">100% Baladi Beef Melty Cheese Pans</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust4">5,390+ Facebook Community &amp; Loyalty Rewards</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span>Open 24 Hours · Sat – Thu</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust1">Mall El Moaz — Rawdat Zayed, Sheikh Zayed</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust2">Direct WhatsApp Delivery &amp; Pickup (0% Commission)</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust3">100% Baladi Beef Melty Cheese Pans</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust4">5,390+ Facebook Community &amp; Loyalty Rewards</span></div>
-        <div class="trust-item"><span class="trust-dot"></span><span>Open 24 Hours · Sat – Thu</span></div>
-      </div>
-    </div>
 
     <!-- Full Interactive Menu -->
     <section id="menu" class="section scroll-reveal">
