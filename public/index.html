@@ -69,6 +69,124 @@
       z-index: 0;
       pointer-events: none;
     }
+    #particleCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Branded 0.9s iOS Liquid Splash Curtain */
+    .intro-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: radial-gradient(circle at 50% 42%, #fff9ed 0%, #f9ead2 60%, #edf6ef 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      transition: transform 0.72s var(--spring), opacity 0.6s ease;
+    }
+    .intro-curtain.gone {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .intro-ring {
+      width: 112px;
+      height: 112px;
+      padding: 4px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, var(--gold-bright), var(--emerald), var(--gold), var(--gold-bright));
+      animation: spinSlow 2.4s linear infinite, introPop 0.6s var(--bounce) both;
+      box-shadow: 0 18px 46px rgba(223, 134, 11, 0.3);
+    }
+    .intro-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fffdf8;
+      animation: spinReverse 2.4s linear infinite;
+    }
+    .intro-word {
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.45rem;
+      color: var(--ink-1);
+      letter-spacing: -0.02em;
+      animation: fadeUpQuick 0.55s var(--spring) 0.14s both;
+    }
+    .intro-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--emerald);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: fadeUpQuick 0.55s var(--spring) 0.24s both;
+    }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+    @keyframes spinReverse { to { transform: rotate(-360deg); } }
+    @keyframes introPop { from { transform: scale(0.55); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    @keyframes fadeUpQuick { from { transform: translateY(12px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+    /* Touch Ripple Wave */
+    .ripple-host { position: relative; overflow: hidden; }
+    .touch-ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 198, 72, 0.55) 0%, rgba(12, 99, 54, 0.18) 60%, transparent 75%);
+      transform: scale(0);
+      pointer-events: none;
+      animation: rippleOut 0.65s var(--spring) forwards;
+    }
+    @keyframes rippleOut {
+      to { transform: scale(3.4); opacity: 0; }
+    }
+
+    /* Sunlight Specular Glint Sweep on Primary CTAs & Signature Tags */
+    .btn-primary, .menu-tag.sig {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 48%;
+      background: linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.52) 50%, transparent 100%);
+      transform: translateX(-160%) skewX(-18deg);
+      animation: sheenSweep 3.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes sheenSweep {
+      0%, 58% { transform: translateX(-160%) skewX(-18deg); }
+      100% { transform: translateX(320%) skewX(-18deg); }
+    }
+
+    /* Confetti Spark Particles */
+    .spark {
+      position: fixed;
+      z-index: 220;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      pointer-events: none;
+      transition: transform 0.78s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.78s ease;
+    }
+
+    /* Active Cart Breathing Aura on iOS Dock */
+    .dock-order-pill.has-items {
+      animation: dockAura 2.4s ease-in-out infinite;
+    }
+    @keyframes dockAura {
+      0%, 100% { box-shadow: 0 10px 24px rgba(12, 99, 54, 0.34), 0 0 0 0 rgba(255, 182, 54, 0.45); }
+      50% { box-shadow: 0 12px 30px rgba(223, 134, 11, 0.45), 0 0 0 7px rgba(255, 182, 54, 0); }
+    }
     .ambient-orbs {
       position: fixed;
       inset: 0;
@@ -202,13 +320,13 @@
     .reveal-line.d3 { animation-delay: 0.26s; }
     @keyframes lineRise { to { transform: translateY(0); opacity: 1; } }
 
-    /* Scroll Cascade Reveal (Works on Mobile Scroll!) */
+    /* Scroll Cascade Reveal with 3D Lift (Works on Mobile Scroll!) */
     .scroll-reveal {
       opacity: 0;
-      transform: translateY(28px) scale(0.98);
-      transition: opacity 0.7s var(--spring), transform 0.7s var(--spring);
+      transform: perspective(900px) translateY(34px) rotateX(6deg) scale(0.97);
+      transition: opacity 0.78s var(--spring), transform 0.85s var(--spring);
     }
-    .scroll-reveal.in { opacity: 1; transform: translateY(0) scale(1); }
+    .scroll-reveal.in { opacity: 1; transform: perspective(900px) translateY(0) rotateX(0deg) scale(1); }
 
     /* Tactile Spring Press (Mobile Native iOS Feel) */
     .pressable { transition: transform 0.22s var(--bounce), box-shadow 0.22s; }
@@ -1108,8 +1226,18 @@
   </style>
 </head>
 <body>
-  <!-- Bright Daylight WebGL Liquid-Silk Shader Backdrop -->
+  <!-- Branded 0.9s iOS Liquid Splash Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-ring">
+      <img src="/images/brand-highlight.jpg" alt="ChitChat" />
+    </div>
+    <div class="intro-word">ChitChat</div>
+    <div class="intro-tag">Coffee &amp; Melty Cheese · 24/7</div>
+  </div>
+
+  <!-- Bright Daylight WebGL Liquid-Silk Shader Backdrop + Floating Bokeh Canvas -->
   <canvas id="shaderCanvas" aria-hidden="true"></canvas>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
   <div class="ambient-orbs" aria-hidden="true">
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
@@ -2135,7 +2263,8 @@
       const namesAr = selectedToppings.map(id => TOPPINGS.find(t => t.id === id)?.ar).join(" + ");
       const cid = "custom-" + builderMax + "-" + selectedToppings.slice().sort().join("-");
       addToCart(cid, `Your Choice Pan (${namesEn})`, `طاستك على كيفك (${namesAr})`, builderPrice, ev);
-      setTimeout(openCart, 320);
+      if (ev && ev.currentTarget) burstConfetti(ev.currentTarget);
+      setTimeout(openCart, 420);
     }
 
     function addToCart(id, en, ar, price, ev) {
@@ -2170,6 +2299,7 @@
       document.getElementById("dockTotal").textContent = `${total} ${lang === "en" ? "EGP" : "ج"}`;
       document.getElementById("cartTotalVal").textContent = `${total} ${lang === "en" ? "EGP" : "ج"}`;
       document.getElementById("dockLiquid").style.height = `${Math.min(100, count * 22)}%`;
+      document.getElementById("noodleDock").classList.toggle("has-items", count > 0);
 
       const box = document.getElementById("cartItems");
       if (!cart.length) {
@@ -2216,7 +2346,9 @@
     }
 
     function tearStub() {
-      document.getElementById("loyaltyStub").classList.add("torn");
+      const stub = document.getElementById("loyaltyStub");
+      stub.classList.add("torn");
+      burstConfetti(stub);
       document.getElementById("loyaltyPhone").focus();
       showToast(lang === "en" ? "VIP Pass claimed — enter your number to activate!" : "تم تفعيل البطاقة — أدخل رقمك لتأكيد الاشتراك!");
     }
@@ -2273,14 +2405,131 @@
     }
 
     /* =====================================================================
-       3. MOBILE-FIRST SCROLL MOTION: APERTURE BOW + PROGRESS + COUNTERS
+       3. MOBILE-FIRST MOTION ENGINE: SPLASH + PARTICLES + RIPPLES + PARALLAX
        ===================================================================== */
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    /* Dismiss Branded Splash Curtain */
+    (function dismissSplash() {
+      const c = document.getElementById("introCurtain");
+      if (!c) return;
+      const delay = reducedMotion ? 80 : 880;
+      setTimeout(() => {
+        c.classList.add("gone");
+        setTimeout(() => c.remove(), 760);
+      }, delay);
+    })();
+
+    /* Floating Golden Bokeh & Steam Wisps Canvas (Touch-Reactive on Mobile!) */
+    (function initParticles() {
+      if (reducedMotion) return;
+      const cvs = document.getElementById("particleCanvas");
+      if (!cvs) return;
+      const ctx = cvs.getContext("2d");
+      let w = 0, h = 0;
+      function sz() {
+        w = cvs.width = window.innerWidth;
+        h = cvs.height = window.innerHeight;
+      }
+      sz();
+      window.addEventListener("resize", sz);
+
+      const count = window.innerWidth < 680 ? 22 : 34;
+      const pts = Array.from({ length: count }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: 2.5 + Math.random() * 5.5,
+        vy: -0.22 - Math.random() * 0.45,
+        vx: (Math.random() - 0.5) * 0.25,
+        a: 0.14 + Math.random() * 0.28,
+        gold: Math.random() > 0.35
+      }));
+
+      let px = -999, py = -999;
+      window.addEventListener("pointermove", e => { px = e.clientX; py = e.clientY; }, { passive: true });
+      window.addEventListener("touchmove", e => {
+        if (e.touches[0]) { px = e.touches[0].clientX; py = e.touches[0].clientY; }
+      }, { passive: true });
+
+      function loop() {
+        ctx.clearRect(0, 0, w, h);
+        for (const p of pts) {
+          p.y += p.vy;
+          p.x += p.vx + Math.sin(p.y * 0.012) * 0.18;
+          const dx = p.x - px, dy = p.y - py;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 110 && dist > 1) {
+            p.x += (dx / dist) * 1.4;
+            p.y += (dy / dist) * 1.4;
+          }
+          if (p.y < -20) { p.y = h + 20; p.x = Math.random() * w; }
+          if (p.x < -20) p.x = w + 20;
+          if (p.x > w + 20) p.x = -20;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.gold
+            ? `rgba(245, 166, 35, ${p.a})`
+            : `rgba(12, 99, 54, ${p.a * 0.7})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+
+    /* Global Touch Ripple Wave on Buttons, Cards & Chips */
+    document.addEventListener("pointerdown", e => {
+      if (reducedMotion) return;
+      const host = e.target.closest(".btn-primary, .btn-secondary, .add-btn, .tier-btn, .topping-chip, .menu-card, .story-pill, .dock-order-pill");
+      if (!host) return;
+      const r = host.getBoundingClientRect();
+      const size = Math.max(r.width, r.height) * 0.65;
+      const rip = document.createElement("span");
+      rip.className = "touch-ripple";
+      rip.style.width = rip.style.height = `${size}px`;
+      rip.style.left = `${e.clientX - r.left - size / 2}px`;
+      rip.style.top = `${e.clientY - r.top - size / 2}px`;
+      if (getComputedStyle(host).position === "static") host.style.position = "relative";
+      host.style.overflow = "hidden";
+      host.appendChild(rip);
+      setTimeout(() => rip.remove(), 680);
+    }, { passive: true });
+
+    /* Tasteful Gold & Emerald Confetti Burst */
+    function burstConfetti(el) {
+      if (reducedMotion || !el) return;
+      const r = el.getBoundingClientRect();
+      const cx = r.left + r.width / 2;
+      const cy = r.top + r.height / 2;
+      const colors = ["#ffb636", "#df860b", "#0c6336", "#4ade80", "#ffffff"];
+      for (let i = 0; i < 18; i++) {
+        const sp = document.createElement("div");
+        sp.className = "spark";
+        sp.style.left = `${cx}px`;
+        sp.style.top = `${cy}px`;
+        sp.style.background = colors[i % colors.length];
+        document.body.appendChild(sp);
+        const ang = (Math.PI * 2 * i) / 18 + (Math.random() - 0.5) * 0.35;
+        const dist = 54 + Math.random() * 76;
+        const dx = Math.cos(ang) * dist;
+        const dy = Math.sin(ang) * dist - 22;
+        const rot = (Math.random() - 0.5) * 320;
+        requestAnimationFrame(() => {
+          sp.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) rotate(${rot.toFixed(0)}deg) scale(0.3)`;
+          sp.style.opacity = "0";
+        });
+        setTimeout(() => sp.remove(), 820);
+      }
+    }
+
     let lastY = window.scrollY;
     let smoothVel = 0;
     const navbar = document.getElementById("navbar");
     const progressEl = document.getElementById("scrollProgress");
     const galGrid = document.getElementById("galleryGrid");
+    const heroFrame = document.querySelector(".hero-frame");
+    const heroEmblem = document.querySelector(".floating-emblem");
 
     function tickScroll() {
       const y = window.scrollY;
@@ -2292,10 +2541,18 @@
       const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       progressEl.style.width = `${Math.min(100, (y / maxS) * 100).toFixed(2)}%`;
 
-      if (!reducedMotion && galGrid) {
-        const bow = Math.max(-5, Math.min(5, smoothVel * 0.13));
-        const sc = 1 + Math.min(0.024, Math.abs(smoothVel) * 0.00045);
-        galGrid.style.transform = `rotateX(${bow.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+      if (!reducedMotion) {
+        if (heroFrame && y < 700) {
+          heroFrame.style.transform = `translate3d(0, ${(y * -0.055).toFixed(1)}px, 0) scale(${(1 + y * 0.00012).toFixed(4)})`;
+        }
+        if (heroEmblem && y < 700) {
+          heroEmblem.style.transform = `translate3d(0, ${(y * -0.09).toFixed(1)}px, 0) rotate(${(y * 0.14).toFixed(1)}deg)`;
+        }
+        if (galGrid) {
+          const bow = Math.max(-5.5, Math.min(5.5, smoothVel * 0.14));
+          const sc = 1 + Math.min(0.028, Math.abs(smoothVel) * 0.0005);
+          galGrid.style.transform = `rotateX(${bow.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+        }
       }
       requestAnimationFrame(tickScroll);
     }
